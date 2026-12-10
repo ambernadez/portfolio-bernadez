@@ -23,7 +23,7 @@
 <!-- HOME SECTION -->
 <section class="self page active" id="home">
   
-  <!-- Top Panel -->
+  <!-- Top Hero Panel -->
   <div class="hero-panel">
     <div class="hero-left">
       <span class="hero-subtitle">Hey, I'm</span>
@@ -112,7 +112,7 @@
   </div>
 </section>
 
-<!-- quiz -->
+<!-- QUIZ -->
 <section class="page" id="quiz">
   <div class="section-head">
     <div><h2>Quiz</h2></div>
@@ -187,26 +187,43 @@
   <div class="quiz-grid" id="laboratory-grid"></div>
 </section>
 
-<!-- exam -->
+<!-- EXAM -->
 <section class="page" id="exam">
   <div class="section-head">
     <div><h2>Exam</h2></div>
   </div>
+
   <div class="quiz-grid" id="exam-grid">
     <div class="quiz-card">
       <div class="file-name" quiz="true">Midterm</div>
-      <img class="card-img" src="midterm.jpg" alt="Exam 1">
+      <img class="card-img" src="midterm.jpg" alt="Midterm">
       <div class="quiz-date-row">
         <span class="field-label">Date:</span>
         <span quiz="true" data-ph="mm/dd/yyyy">10/06/26</span>
       </div>
     </div>
 
+    <div class="quiz-card">
+      <div class="file-name" quiz="true">System Project</div>
+      <img
+        class="card-img"
+        src="systemgrade(1).jpg"
+        data-images="systemgrade(1).jpg, systemgrade.jpg"
+        alt="System Project 1"
+      >
+      <div class="quiz-date-row">
+        <span class="field-label">Date:</span>
+        <span quiz="true" data-ph="mm/dd/yyyy">12/10/26</span>
+      </div>
+    </div>
+  </div>
 </section>
 
 <div id="image-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="Image preview">
-  <span class="modal-close" id="modal-close" role="button" tabindex="0" aria-label="Close preview">&times;</span>
+  <button type="button" class="modal-close" id="modal-close" aria-label="Close preview">&times;</button>
+  <button type="button" class="modal-arrow modal-prev" aria-label="Previous image">&#10094;</button>
   <img id="modal-img" src="" alt="Full Size Image">
+  <button type="button" class="modal-arrow modal-next" aria-label="Next image">&#10095;</button>
 </div>
 
 <script src="script.js"></script>
